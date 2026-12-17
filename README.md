@@ -87,3 +87,8 @@ Aashima Sharma, Arzoo Miglani, Simarjit Kaur, Aditi Sikarwar, Monia Digra.
 ## License
 
 No license has been chosen yet. Add one (for example MIT) before reuse.
+
+
+---
+
+More of my GPU and LLM systems work: [github.com/aditii010](https://github.com/aditii010)
